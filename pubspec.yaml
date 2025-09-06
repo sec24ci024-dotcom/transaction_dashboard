@@ -1,0 +1,16 @@
+name: transaction_dashboard
+description: A Flutter Kanban-style transaction dashboard
+publish_to: 'none'
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.1.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/transactions.json
